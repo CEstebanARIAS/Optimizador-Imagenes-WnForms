@@ -1,0 +1,16 @@
+C:\Users\asusl\source\repos\conversorArchivos\conversorArchivos\bin\Debug\net8.0-windows\conversorArchivos.exe
+C:\Users\asusl\source\repos\conversorArchivos\conversorArchivos\bin\Debug\net8.0-windows\conversorArchivos.deps.json
+C:\Users\asusl\source\repos\conversorArchivos\conversorArchivos\bin\Debug\net8.0-windows\conversorArchivos.runtimeconfig.json
+C:\Users\asusl\source\repos\conversorArchivos\conversorArchivos\bin\Debug\net8.0-windows\conversorArchivos.dll
+C:\Users\asusl\source\repos\conversorArchivos\conversorArchivos\bin\Debug\net8.0-windows\conversorArchivos.pdb
+C:\Users\asusl\source\repos\conversorArchivos\conversorArchivos\obj\Debug\net8.0-windows\conversorArchivos.Form1.resources
+C:\Users\asusl\source\repos\conversorArchivos\conversorArchivos\obj\Debug\net8.0-windows\conversorArchivos.csproj.GenerateResource.cache
+C:\Users\asusl\source\repos\conversorArchivos\conversorArchivos\obj\Debug\net8.0-windows\conversorArchivos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\asusl\source\repos\conversorArchivos\conversorArchivos\obj\Debug\net8.0-windows\conversorArchivos.AssemblyInfoInputs.cache
+C:\Users\asusl\source\repos\conversorArchivos\conversorArchivos\obj\Debug\net8.0-windows\conversorArchivos.AssemblyInfo.cs
+C:\Users\asusl\source\repos\conversorArchivos\conversorArchivos\obj\Debug\net8.0-windows\conversorArchivos.csproj.CoreCompileInputs.cache
+C:\Users\asusl\source\repos\conversorArchivos\conversorArchivos\obj\Debug\net8.0-windows\conversorArchivos.dll
+C:\Users\asusl\source\repos\conversorArchivos\conversorArchivos\obj\Debug\net8.0-windows\refint\conversorArchivos.dll
+C:\Users\asusl\source\repos\conversorArchivos\conversorArchivos\obj\Debug\net8.0-windows\conversorArchivos.pdb
+C:\Users\asusl\source\repos\conversorArchivos\conversorArchivos\obj\Debug\net8.0-windows\conversorArchivos.genruntimeconfig.cache
+C:\Users\asusl\source\repos\conversorArchivos\conversorArchivos\obj\Debug\net8.0-windows\ref\conversorArchivos.dll

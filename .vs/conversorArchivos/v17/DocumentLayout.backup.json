@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\asusl\\source\\repos\\conversorArchivos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7E79C15A-2298-4C80-9CFC-1B90B7C265AC}|conversorArchivos\\conversorArchivos.csproj|c:\\users\\asusl\\source\\repos\\conversorarchivos\\conversorarchivos\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E79C15A-2298-4C80-9CFC-1B90B7C265AC}|conversorArchivos\\conversorArchivos.csproj|solutionrelative:conversorarchivos\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E79C15A-2298-4C80-9CFC-1B90B7C265AC}|conversorArchivos\\conversorArchivos.csproj|c:\\users\\asusl\\source\\repos\\conversorarchivos\\conversorarchivos\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7E79C15A-2298-4C80-9CFC-1B90B7C265AC}|conversorArchivos\\conversorArchivos.csproj|solutionrelative:conversorarchivos\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\asusl\\source\\repos\\conversorArchivos\\conversorArchivos\\Form1.cs",
+              "RelativeDocumentMoniker": "conversorArchivos\\Form1.cs",
+              "ToolTip": "C:\\Users\\asusl\\source\\repos\\conversorArchivos\\conversorArchivos\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "conversorArchivos\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T18:25:06.465Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\asusl\\source\\repos\\conversorArchivos\\conversorArchivos\\Form1.cs",
+              "RelativeDocumentMoniker": "conversorArchivos\\Form1.cs",
+              "ToolTip": "C:\\Users\\asusl\\source\\repos\\conversorArchivos\\conversorArchivos\\Form1.cs",
+              "RelativeToolTip": "conversorArchivos\\Form1.cs",
+              "ViewState": "AgIAAD0BAAAAAAAAAAAIwEwBAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T22:00:37.373Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
